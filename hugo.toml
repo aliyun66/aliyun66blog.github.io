@@ -1,0 +1,5 @@
+theme = "PaperMod"
+title = "我的博客"
+baseURL = "https://aliyun66.github.io/"
+languageCode = "zh-cn"
+
